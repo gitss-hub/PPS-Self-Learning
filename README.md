@@ -19,8 +19,8 @@
 
 | Particulars | Details |
 |:---|:---|
-| **Name** | Yashvardhan Parulekar |
-| **Roll Number** | 75 |
+| **Name** | Gitesh Banka |
+| **Roll Number** | 136 |
 | **Department** | Artificial Intelligence & Machine Learning |
 | **Institution** | D. Y. Patil College of Engineering and Technology |
 | **Academic Year** | 2026–27 |
@@ -137,7 +137,7 @@ PPS-Self-Learning/
 
 ## 🚀 CODE. CREATE. INNOVATE.
 
-**Yashvardhan Parulekar**
+**Gitesh Banka**
 
 `AIML` • `2026–27` • `PPS`
 
