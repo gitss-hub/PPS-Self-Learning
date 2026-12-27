@@ -11,5 +11,5 @@ int main(void) {
         printf("Student has failed.\n");
     }
 
-    
+    return 0;
 }
